@@ -4,16 +4,31 @@ document.getElementById('year').textContent = new Date().getFullYear();
 const header = document.getElementById('header');
 const floatCta = document.getElementById('floatCta');
 const heroBg = document.getElementById('heroBg');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-window.addEventListener('scroll', () => {
+let ticking = false;
+
+function updateOnScroll() {
   const y = window.scrollY;
   header.classList.toggle('scrolled', y > 40);
   floatCta.classList.toggle('visible', y > 420);
-  if (heroBg && y < window.innerHeight * 1.2) {
-    heroBg.style.transform = `translate3d(0, ${y * 0.12}px, 0) scale(1.04)`;
+
+  if (!reduceMotion && heroBg && y < window.innerHeight * 1.2) {
+    heroBg.style.transform = `translate3d(0, ${y * 0.1}px, 0) scale(1.04)`;
+  }
+  ticking = false;
+}
+
+window.addEventListener('scroll', () => {
+  if (!ticking) {
+    window.requestAnimationFrame(updateOnScroll);
+    ticking = true;
   }
 }, { passive: true });
 
+updateOnScroll();
+
+// Menu mobile
 const burger = document.getElementById('burger');
 const navLinks = document.getElementById('navLinks');
 
@@ -29,6 +44,7 @@ document.querySelectorAll('.nav-links a').forEach(link => {
   });
 });
 
+// Tabs menu
 const tabs = document.querySelectorAll('.tab-btn');
 const panels = document.querySelectorAll('.menu-panel');
 
@@ -42,6 +58,7 @@ tabs.forEach(btn => {
   });
 });
 
+// Orari e stato aperto/chiuso
 const schedule = {
   1: [7, 24],
   2: [7, 24],
@@ -75,13 +92,18 @@ if (statusEl) {
     : '<span class="dot"></span> Chiuso ora';
 }
 
-const io = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('in');
-      io.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+// Animazioni di ingresso fluide
+if (reduceMotion) {
+  document.querySelectorAll('.reveal, .reveal-l, .reveal-r').forEach(el => el.classList.add('in'));
+} else {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
 
-document.querySelectorAll('.reveal, .reveal-l, .reveal-r').forEach(el => io.observe(el));
+  document.querySelectorAll('.reveal, .reveal-l, .reveal-r').forEach(el => io.observe(el));
+}
