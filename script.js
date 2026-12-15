@@ -1,7 +1,6 @@
 document.documentElement.classList.add('js-ready');
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// Header & Parallax Hero
 const header = document.getElementById('header');
 const floatCta = document.getElementById('floatCta');
 const heroBg = document.getElementById('heroBg');
@@ -11,11 +10,10 @@ window.addEventListener('scroll', () => {
   header.classList.toggle('scrolled', y > 40);
   floatCta.classList.toggle('visible', y > 420);
   if (heroBg && y < window.innerHeight * 1.2) {
-    heroBg.style.transform = `translate3d(0, ${y * 0.16}px, 0) scale(1.04)`;
+    heroBg.style.transform = `translate3d(0, ${y * 0.12}px, 0) scale(1.04)`;
   }
 }, { passive: true });
 
-// Menu Mobile
 const burger = document.getElementById('burger');
 const navLinks = document.getElementById('navLinks');
 
@@ -31,7 +29,6 @@ document.querySelectorAll('.nav-links a').forEach(link => {
   });
 });
 
-// Tabs Menu
 const tabs = document.querySelectorAll('.tab-btn');
 const panels = document.querySelectorAll('.menu-panel');
 
@@ -45,7 +42,6 @@ tabs.forEach(btn => {
   });
 });
 
-// Orari reali e stato Aperto/Chiuso
 const schedule = {
   1: [7, 24],
   2: [7, 24],
@@ -79,7 +75,6 @@ if (statusEl) {
     : '<span class="dot"></span> Chiuso ora';
 }
 
-// Animazioni allo scroll
 const io = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -87,6 +82,6 @@ const io = new IntersectionObserver(entries => {
       io.unobserve(entry.target);
     }
   });
-}, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+}, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
 
 document.querySelectorAll('.reveal, .reveal-l, .reveal-r').forEach(el => io.observe(el));
