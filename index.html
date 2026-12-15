@@ -3,34 +3,78 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tarantino Coffee &amp; Drinks — Caffè e aperitivi | Roma</title>
-  <meta name="description" content="Tarantino Coffee &amp; Drinks (Caffè e aperitivi) a Roma, Circonvallazione Gianicolense 62. Caffetteria, forno, panini, aperitivi e cocktail.">
-  <meta name="keywords" content="caffè Roma, bar Gianicolense, aperitivo Roma, cocktail, cornetti, panini, Tarantino Coffee">
-  <meta property="og:title" content="Tarantino Coffee &amp; Drinks — Caffè e aperitivi Roma">
-  <meta property="og:description" content="Caffetteria, forno, panini e drink in Circonvallazione Gianicolense 62, Roma.">
-  <meta property="og:type" content="restaurant">
-  <meta property="og:image" content="img/interno.webp">
+  <title>Tarantino Coffee &amp; Drinks — Caffè, colazione e aperitivo a Roma Gianicolense</title>
+  <meta name="description" content="Tarantino Coffee &amp; Drinks, Circonvallazione Gianicolense 62, Roma. Colazione dalle 07:00, cornetti, panini, aperitivo e cocktail fino all'una. Aperto tutti i giorni.">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="canonical" href="https://website-improvement-68d917.netlify.app/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Tarantino Coffee &amp; Drinks">
+  <meta property="og:title" content="Tarantino Coffee &amp; Drinks — Caffè e drink a Roma">
+  <meta property="og:description" content="Colazione, pranzo veloce e aperitivo in Circonvallazione Gianicolense 62, Roma. Aperto tutti i giorni dalle 07:00.">
+  <meta property="og:url" content="https://website-improvement-68d917.netlify.app/">
+  <meta property="og:image" content="https://website-improvement-68d917.netlify.app/.netlify/images?url=/img/interno.jpg&amp;w=1200&amp;h=630&amp;fit=cover&amp;fm=jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" as="image" href="/.netlify/images?url=/img/interno.jpg&amp;w=1600&amp;fm=webp&amp;q=70"
+        imagesrcset="/.netlify/images?url=/img/interno.jpg&amp;w=800&amp;fm=webp&amp;q=70 800w, /.netlify/images?url=/img/interno.jpg&amp;w=1600&amp;fm=webp&amp;q=70 1600w"
+        imagesizes="100vw" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Tarantino Coffee & Drinks",
+    "url": "https://website-improvement-68d917.netlify.app/",
+    "image": "https://website-improvement-68d917.netlify.app/img/interno.jpg",
+    "telephone": "+39 06 581 6692",
+    "priceRange": "€",
+    "servesCuisine": ["Caffetteria", "Colazione", "Panini", "Aperitivo", "Cocktail"],
+    "paymentAccepted": "Contanti, Carta di credito, Bancomat",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Circonvallazione Gianicolense 62",
+      "postalCode": "00152",
+      "addressLocality": "Roma",
+      "addressRegion": "RM",
+      "addressCountry": "IT"
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Circonvallazione+Gianicolense+62+Roma",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Sunday"], "opens": "07:00", "closes": "00:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday", "Friday", "Saturday"], "opens": "07:00", "closes": "01:00" }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
 
   <header id="header">
     <div class="wrap nav">
-      <a href="#hero" class="logo">
+      <a href="#hero" class="logo" aria-label="Tarantino Coffee &amp; Drinks — torna all'inizio">
         <span class="brand">Tarantino <em>Coffee &amp; Drinks</em></span>
-        <span class="sub">Caffè e aperitivi · Roma</span>
+        <span class="sub">Caffè e Drink · Roma</span>
       </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#storia">Il locale</a></li>
-        <li><a href="#menu">Menu</a></li>
-        <li><a href="#recensioni">Recensioni</a></li>
-        <li><a href="#contatti">Contatti</a></li>
-      </ul>
+      <nav aria-label="Navigazione principale">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#storia">Il locale</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#recensioni">Recensioni</a></li>
+          <li><a href="#contatti">Orari e contatti</a></li>
+          <li class="nav-links-call"><a href="tel:+39065816692" class="btn btn-fill">Chiama 06 581 6692</a></li>
+        </ul>
+      </nav>
       <a href="tel:+39065816692" class="nav-phone">06 581 6692</a>
-      <button class="burger" id="burger" aria-label="Apri menu">
+      <button class="burger" id="burger" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="navLinks">
         <span></span>
         <span></span>
         <span></span>
@@ -38,249 +82,283 @@
     </div>
   </header>
 
-  <section class="hero" id="hero">
-    <div class="hero-bg" id="heroBg"></div>
-    <div class="hero-veil"></div>
-    <div class="wrap hero-inner">
-      <span class="eyebrow reveal">Circonvallazione Gianicolense 62 · Roma</span>
-      <h1 class="reveal">Tarantino<br><em>Coffee &amp; Drinks</em></h1>
-      <p class="reveal">Caffè, cornetti, panini e cocktail in un unico spazio aperto tutti i giorni dalle 07:00.</p>
-      <div class="hero-cta reveal">
-        <a href="#menu" class="btn btn-fill">Esplora il menu</a>
-        <a href="#contatti" class="btn btn-ghost">Orari e mappa</a>
+  <main id="main">
+    <section class="hero" id="hero">
+      <div class="hero-bg" id="heroBg">
+        <img src="/.netlify/images?url=/img/interno.jpg&amp;w=1600&amp;fm=webp&amp;q=70"
+             srcset="/.netlify/images?url=/img/interno.jpg&amp;w=800&amp;fm=webp&amp;q=70 800w, /.netlify/images?url=/img/interno.jpg&amp;w=1600&amp;fm=webp&amp;q=70 1600w"
+             sizes="100vw" width="1344" height="756" alt="" fetchpriority="high" decoding="async">
       </div>
-      <div class="hero-stats reveal">
-        <div class="stat"><div class="num">4.2</div><div class="lbl">Google Rating</div></div>
-        <div class="stat"><div class="num">160</div><div class="lbl">Recensioni</div></div>
-        <div class="stat"><div class="num">07:00</div><div class="lbl">Apertura</div></div>
-        <div class="stat"><div class="num">01:00</div><div class="lbl">Chiusura sera</div></div>
-      </div>
-    </div>
-  </section>
-
-  <div class="strip" aria-hidden="true">
-    <div class="strip-track">
-      <span>Espresso</span><span class="sep">/</span>
-      <span>Cornetti</span><span class="sep">/</span>
-      <span>Panini</span><span class="sep">/</span>
-      <span>Aperitivo</span><span class="sep">/</span>
-      <span>Cocktail</span><span class="sep">/</span>
-      <span>Spiaperitivirits</span><span class="sep">/</span>
-      <span>Espresso</span><span class="sep">/</span>
-      <span>Cornetti</span><span class="sep">/</span>
-      <span>Panini</span><span class="sep">/</span>
-      <span>Aperitivo</span><span class="sep">/</span>
-      <span>Cocktail</span><span class="sep">/</span>
-      <span>aperitivi</span><span class="sep">/</span>
-    </div>
-  </div>
-
-  <section class="about-section" id="storia">
-    <div class="wrap">
-      <div class="about-grid">
-        <div class="about-photo reveal-l">
-          <img src="img/colazione.jpg" alt="Cornetto al pistacchio, muffin e cappuccino" onerror="this.closest('.about-photo').classList.add('no-img')">
+      <div class="hero-veil"></div>
+      <div class="wrap hero-inner">
+        <span class="eyebrow reveal">Circonvallazione Gianicolense 62 · Roma</span>
+        <h1 class="reveal">Tarantino<br><em>Coffee &amp; Drinks</em></h1>
+        <p class="reveal">Dal primo espresso delle 07:00 all'ultimo drink della sera: cornetti, panini e aperitivo in un unico bar di quartiere, aperto tutti i giorni.</p>
+        <div class="hero-cta reveal">
+          <a href="#menu" class="btn btn-fill">Esplora il menu</a>
+          <a href="#contatti" class="btn btn-ghost">Orari e mappa</a>
         </div>
+        <div class="hero-live reveal">
+          <span class="status neutral" data-status><span class="dot"></span> <span data-status-text>Aperto tutti i giorni dalle 07:00</span></span>
+        </div>
+        <dl class="hero-stats reveal">
+          <div class="stat"><dt class="lbl">Google Rating</dt><dd class="num">4.2<span class="of">/5</span></dd></div>
+          <div class="stat"><dt class="lbl">Recensioni</dt><dd class="num">160</dd></div>
+          <div class="stat"><dt class="lbl">Apertura</dt><dd class="num">07:00</dd></div>
+          <div class="stat"><dt class="lbl" id="closeLbl">Chiusura sera</dt><dd class="num" id="closeNum">01:00</dd></div>
+        </dl>
+      </div>
+    </section>
 
-        <div class="about-points reveal-r">
-          <span class="sec-tag">Il locale</span>
-          <h2>Servizio <em>continuo</em></h2>
-          <p class="lead">Un punto di ritrovo in Circonvallazione Gianicolense per colazione, pausa pranzo e drink serali.</p>
+    <div class="strip" aria-hidden="true">
+      <div class="strip-track">
+        <span>Espresso</span><span class="sep">/</span>
+        <span>Cornetti</span><span class="sep">/</span>
+        <span>Panini</span><span class="sep">/</span>
+        <span>Aperitivo</span><span class="sep">/</span>
+        <span>Cocktail</span><span class="sep">/</span>
+        <span>Drink</span><span class="sep">/</span>
+        <span>Espresso</span><span class="sep">/</span>
+        <span>Cornetti</span><span class="sep">/</span>
+        <span>Panini</span><span class="sep">/</span>
+        <span>Aperitivo</span><span class="sep">/</span>
+        <span>Cocktail</span><span class="sep">/</span>
+        <span>Drink</span><span class="sep">/</span>
+      </div>
+    </div>
 
-          <div class="point-list">
-            <div class="point">
-              <span class="idx">01</span>
-              <div>
-                <h3>Caffetteria</h3>
-                <p>Espresso, cappuccino, caffè latte e preparazioni fredde servite al banco dalle 07:00.</p>
+    <section class="about-section" id="storia">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="about-photo reveal-l">
+            <img src="/.netlify/images?url=/img/colazione.jpg&amp;w=720&amp;fm=webp"
+                 srcset="/.netlify/images?url=/img/colazione.jpg&amp;w=480&amp;fm=webp 480w, /.netlify/images?url=/img/colazione.jpg&amp;w=895&amp;fm=webp 895w"
+                 sizes="(max-width: 960px) 90vw, 520px" width="895" height="1120" loading="lazy" decoding="async"
+                 alt="Cornetto al pistacchio, muffin e cappuccino sul banco in marmo">
+          </div>
+
+          <div class="about-points reveal-r">
+            <span class="sec-tag">Il locale</span>
+            <h2>Servizio <em>continuo</em></h2>
+            <p class="lead">Un punto di ritrovo in Circonvallazione Gianicolense per la colazione, la pausa pranzo e i drink della sera, senza interruzioni dalle 07:00 a tarda notte.</p>
+
+            <div class="point-list">
+              <div class="point">
+                <span class="idx">01</span>
+                <div>
+                  <span class="when">Mattina</span>
+                  <h3>Caffetteria</h3>
+                  <p>Espresso, cappuccino, caffè latte e preparazioni fredde servite al banco dalle 07:00.</p>
+                </div>
               </div>
-            </div>
-            <div class="point">
-              <span class="idx">02</span>
-              <div>
-                <h3>Forno e panini</h3>
-                <p>Cornetti classici e al pistacchio, muffin, pasticcini, panini farciti e arrosto italiano.</p>
+              <div class="point">
+                <span class="idx">02</span>
+                <div>
+                  <span class="when">Tutto il giorno</span>
+                  <h3>Forno e panini</h3>
+                  <p>Cornetti classici e al pistacchio, muffin, pasticcini, panini farciti e arrosto italiano.</p>
+                </div>
               </div>
-            </div>
-            <div class="point">
-              <span class="idx">03</span>
-              <div>
-                <h3>Drink e aperitivi</h3>
-                <p>Birra alla spina, Aperol Spritz, cocktail classici e una selezione di distillati e aperitivi</p>
+              <div class="point">
+                <span class="idx">03</span>
+                <div>
+                  <span class="when">Sera</span>
+                  <h3>Drink e cocktail</h3>
+                  <p>Birra alla spina, Aperol Spritz, cocktail classici e una selezione di drink al banco.</p>
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
 
-      <div class="photo-row reveal">
-        <figure class="photo-card">
-          <img src="img/interno.jpg" alt="Banco e bottigliera del locale" onerror="this.closest('.photo-card').classList.add('no-img')">
-          <figcaption>Banco e aperitivi</figcaption>
-        </figure>
-        <figure class="photo-card">
-          <img src="img/caffe.jpg" alt="Caffè cremoso in bicchiere" onerror="this.closest('.photo-card').classList.add('no-img')">
-          <figcaption>Caffè e crema</figcaption>
-        </figure>
-        <figure class="photo-card">
-          <img src="img/esterno.jpg" alt="Esterno su Circonvallazione Gianicolense" onerror="this.closest('.photo-card').classList.add('no-img')">
-          <figcaption>Gianicolense 62</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="menu-section" id="menu">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-tag">Menu</span>
-        <h2>Selezione <em>giornaliera</em></h2>
-        <p>Prezzi indicativi applicati al banco e ai tavoli.</p>
-      </div>
-
-      <div class="menu-tabs reveal">
-        <button class="tab-btn active" data-tab="caffe">Caffè</button>
-        <button class="tab-btn" data-tab="forno">Forno</button>
-        <button class="tab-btn" data-tab="panini">Panini</button>
-        <button class="tab-btn" data-tab="drinks">Drinks</button>
-      </div>
-
-      <div class="menu-panel active" id="tab-caffe">
-        <div class="menu-grid">
-          <div class="menu-row"><div class="info"><div class="name">Espresso</div><div class="desc">Servizio classico al banco</div></div><div class="price">€ 1,00</div></div>
-          <div class="menu-row"><div class="info"><div class="name">Cappuccino</div><div class="desc">Espresso e crema di latte</div></div><div class="price">€ 1,50</div></div>
-          <div class="menu-row"><div class="info"><div class="name">Caffè latte</div><div class="desc">Latte caldo e caffè</div></div><div class="price">€ 1,80</div></div>
-          <div class="menu-row"><div class="info"><div class="name">Caffè cremoso / shakerato</div><div class="desc">Preparazione fredda o in crema</div></div><div class="price">€ 2,50</div></div>
+        <div class="photo-row reveal">
+          <figure class="photo-card">
+            <img src="/.netlify/images?url=/img/interno.jpg&amp;w=640&amp;h=480&amp;fit=cover&amp;fm=webp"
+                 width="640" height="480" loading="lazy" decoding="async" alt="Banco con macchina espresso e bottigliera illuminata">
+            <figcaption>Banco e drink</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="/.netlify/images?url=/img/caffe.jpg&amp;w=640&amp;h=480&amp;fit=cover&amp;fm=webp"
+                 width="640" height="480" loading="lazy" decoding="async" alt="Caffè cremoso servito in bicchiere con cucchiaino">
+            <figcaption>Caffè e crema</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="/.netlify/images?url=/img/aperitivo.jpg&amp;w=640&amp;h=480&amp;fit=cover&amp;fm=webp"
+                 width="640" height="480" loading="lazy" decoding="async" alt="Due Aperol Spritz con olive e patatine su un tavolino all'aperto">
+            <figcaption>Aperitivo all'aperto</figcaption>
+          </figure>
         </div>
       </div>
+    </section>
 
-      <div class="menu-panel" id="tab-forno">
-        <div class="menu-grid">
-          <div class="menu-row"><div class="info"><div class="name">Cornetto classico</div><div class="desc">Vuoto o farcito</div></div><div class="price">€ 1,20</div></div>
-          <div class="menu-row"><div class="info"><div class="name">Cornetto al pistacchio</div><div class="desc">Glassato con granella</div></div><div class="price">€ 2,00</div></div>
-          <div class="menu-row"><div class="info"><div class="name">Muffin</div><div class="desc">Gusti assortiti</div></div><div class="price">€ 2,00</div></div>
-          <div class="menu-row"><div class="info"><div class="name">Pasticcini</div><div class="desc">Selezione del giorno</div></div><div class="price">€ 1,50</div></div>
+    <section class="menu-section" id="menu">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Menu</span>
+          <h2>Selezione <em>giornaliera</em></h2>
+          <p>Prezzi indicativi applicati al banco e ai tavoli.</p>
         </div>
-      </div>
 
-      <div class="menu-panel" id="tab-panini">
-        <div class="menu-grid">
-          <div class="menu-row"><div class="info"><div class="name">Panino classico</div><div class="desc">Prosciutto, formaggio e verdure</div></div><div class="price">€ 3,50</div></div>
-          <div class="menu-row"><div class="info"><div class="name">Panino farcito</div><div class="desc">Salumi e formaggi selezionati</div></div><div class="price">€ 4,50</div></div>
-          <div class="menu-row"><div class="info"><div class="name">Arrosto italiano</div><div class="desc">Specialità della casa</div></div><div class="price">€ 7,00</div></div>
+        <div class="menu-tabs reveal" role="tablist" aria-label="Categorie del menu">
+          <button class="tab-btn active" type="button" role="tab" id="tabbtn-caffe" aria-selected="true" aria-controls="tab-caffe" data-tab="caffe">Caffè</button>
+          <button class="tab-btn" type="button" role="tab" id="tabbtn-forno" aria-selected="false" aria-controls="tab-forno" tabindex="-1" data-tab="forno">Forno</button>
+          <button class="tab-btn" type="button" role="tab" id="tabbtn-panini" aria-selected="false" aria-controls="tab-panini" tabindex="-1" data-tab="panini">Panini</button>
+          <button class="tab-btn" type="button" role="tab" id="tabbtn-drinks" aria-selected="false" aria-controls="tab-drinks" tabindex="-1" data-tab="drinks">Drinks</button>
         </div>
-      </div>
+        <p class="menu-hint" id="menuHint" hidden></p>
 
-      <div class="menu-panel" id="tab-drinks">
-        <div class="menu-grid">
-          <div class="menu-row"><div class="info"><div class="name">Birra alla spina</div><div class="desc">Bionda fresca</div></div><div class="price">€ 4,00</div></div>
-          <div class="menu-row"><div class="info"><div class="name">Aperol Spritz</div><div class="desc">Aperol, prosecco e soda</div></div><div class="price">€ 5,00</div></div>
-          <div class="menu-row"><div class="info"><div class="name">Cocktail classici</div><div class="desc">Preparati al momento</div></div><div class="price">€ 6,00</div></div>
-          <div class="menu-row"><div class="info"><div class="name">aperitivi e distillati</div><div class="desc">Selezione al banco</div></div><div class="price">da € 5,00</div></div>
-        </div>
-      </div>
-
-      <p class="menu-note">I prezzi indicati possono variare. Per disponibilità e dettagli chiama il +39 06 581 6692.</p>
-    </div>
-  </section>
-
-  <section class="reviews" id="recensioni">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-tag">Recensioni</span>
-        <h2>Cosa dicono <em>su Google</em></h2>
-        <div class="rating-summary">
-          <strong>4.2 / 5</strong>
-          <span>·</span>
-          <span>160 recensioni verificate su Google</span>
-        </div>
-      </div>
-
-      <div class="review-cards">
-        <article class="review-card reveal">
-          <div class="stars">★★★★★</div>
-          <p>“Personale cordiale e disponibile. Cornetti e panini al mattino, birra o Aperol la sera.”</p>
-          <div class="who">Recensione Google</div>
-        </article>
-
-        <article class="review-card reveal">
-          <div class="stars">★★★★★</div>
-          <p>“Caffè buono ed economico. Due cappuccini e due pasticcini a 8 euro: buon rapporto qualità-prezzo.”</p>
-          <div class="who">Laura B. · Google</div>
-        </article>
-
-        <article class="review-card reveal">
-          <div class="stars">★★★★☆</div>
-          <p>“Buona scelta per l'arrosto italiano, caffè e cornetti. Muffin freschi.”</p>
-          <div class="who">Giuseppe T. · Google</div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contatti">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-tag">Contatti</span>
-        <h2>Orari e <em>posizione</em></h2>
-        <p>Circonvallazione Gianicolense 62, 00152 Roma.</p>
-      </div>
-
-      <div class="contact-split">
-        <div class="contact-left reveal-l">
-          <span id="openStatus" class="status open"><span class="dot"></span> Aperto ora</span>
-          <ul class="contact-info">
-            <li>
-              <div class="lbl">Indirizzo</div>
-              <div class="val">Circonvallazione Gianicolense, 62 — 00152 Roma RM</div>
-            </li>
-            <li>
-              <div class="lbl">Telefono</div>
-              <div class="val"><a href="tel:+39065816692">+39 06 581 6692</a></div>
-            </li>
-            <li>
-              <div class="lbl">Servizi</div>
-              <div class="val">Pagamenti con carta · Spazi esterni · Asporto · Accessibile</div>
-            </li>
+        <div class="menu-panel active" id="tab-caffe" role="tabpanel" aria-labelledby="tabbtn-caffe">
+          <ul class="menu-grid">
+            <li class="menu-row"><div class="info"><div class="name">Espresso</div><div class="desc">Servizio classico al banco</div></div><div class="price">€ 1,00</div></li>
+            <li class="menu-row"><div class="info"><div class="name">Cappuccino</div><div class="desc">Espresso e crema di latte</div></div><div class="price">€ 1,50</div></li>
+            <li class="menu-row"><div class="info"><div class="name">Caffè latte</div><div class="desc">Latte caldo e caffè</div></div><div class="price">€ 1,80</div></li>
+            <li class="menu-row"><div class="info"><div class="name">Caffè cremoso / shakerato</div><div class="desc">Preparazione fredda o in crema</div></div><div class="price">€ 2,50</div></li>
           </ul>
-          <div class="tags">
-            <span>Caffè</span><span>Cornetti</span><span>Panini</span>
-            <span>Aperitivo</span><span>Cocktail</span><span>aperitivi</span>
-          </div>
-          <div class="contact-actions">
-            <a href="tel:+39065816692" class="btn btn-fill">Chiama ora</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Circonvallazione+Gianicolense+62+Roma" target="_blank" rel="noopener" class="btn btn-ghost">Apri su Maps</a>
+        </div>
+
+        <div class="menu-panel" id="tab-forno" role="tabpanel" aria-labelledby="tabbtn-forno" hidden>
+          <ul class="menu-grid">
+            <li class="menu-row"><div class="info"><div class="name">Cornetto classico</div><div class="desc">Vuoto o farcito</div></div><div class="price">€ 1,20</div></li>
+            <li class="menu-row"><div class="info"><div class="name">Cornetto al pistacchio</div><div class="desc">Glassato con granella</div></div><div class="price">€ 2,00</div></li>
+            <li class="menu-row"><div class="info"><div class="name">Muffin</div><div class="desc">Gusti assortiti</div></div><div class="price">€ 2,00</div></li>
+            <li class="menu-row"><div class="info"><div class="name">Pasticcini</div><div class="desc">Selezione del giorno</div></div><div class="price">€ 1,50</div></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="tab-panini" role="tabpanel" aria-labelledby="tabbtn-panini" hidden>
+          <ul class="menu-grid">
+            <li class="menu-row"><div class="info"><div class="name">Panino classico</div><div class="desc">Prosciutto, formaggio e verdure</div></div><div class="price">€ 3,50</div></li>
+            <li class="menu-row"><div class="info"><div class="name">Panino farcito</div><div class="desc">Salumi e formaggi selezionati</div></div><div class="price">€ 4,50</div></li>
+            <li class="menu-row"><div class="info"><div class="name">Arrosto italiano</div><div class="desc">Specialità della casa</div></div><div class="price">€ 7,00</div></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="tab-drinks" role="tabpanel" aria-labelledby="tabbtn-drinks" hidden>
+          <ul class="menu-grid">
+            <li class="menu-row"><div class="info"><div class="name">Birra alla spina</div><div class="desc">Bionda fresca</div></div><div class="price">€ 4,00</div></li>
+            <li class="menu-row"><div class="info"><div class="name">Aperol Spritz</div><div class="desc">Aperol, prosecco e soda</div></div><div class="price">€ 5,00</div></li>
+            <li class="menu-row"><div class="info"><div class="name">Cocktail classici</div><div class="desc">Preparati al momento</div></div><div class="price">€ 6,00</div></li>
+            <li class="menu-row"><div class="info"><div class="name">Drink e distillati</div><div class="desc">Selezione al banco</div></div><div class="price">da € 5,00</div></li>
+          </ul>
+        </div>
+
+        <p class="menu-note">I prezzi indicati possono variare. Per disponibilità e dettagli chiama il <a href="tel:+39065816692">+39 06 581 6692</a>.</p>
+      </div>
+    </section>
+
+    <section class="reviews" id="recensioni">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Recensioni</span>
+          <h2>Cosa dicono <em>su Google</em></h2>
+          <div class="rating-summary">
+            <span class="stars" aria-hidden="true">★★★★☆</span>
+            <strong>4.2 / 5</strong>
+            <span aria-hidden="true">·</span>
+            <span>160 recensioni su Google</span>
           </div>
         </div>
 
-        <div class="contact-right reveal-r">
-          <div class="hours-box">
-            <h4>Orari settimanali</h4>
-            <div class="hours-row" data-day="1"><span class="d">Lunedì</span><span class="h">07:00 – 00:00</span></div>
-            <div class="hours-row" data-day="2"><span class="d">Martedì</span><span class="h">07:00 – 00:00</span></div>
-            <div class="hours-row" data-day="3"><span class="d">Mercoledì</span><span class="h">07:00 – 00:00</span></div>
-            <div class="hours-row" data-day="4"><span class="d">Giovedì</span><span class="h">07:00 – 01:00</span></div>
-            <div class="hours-row" data-day="5"><span class="d">Venerdì</span><span class="h">07:00 – 01:00</span></div>
-            <div class="hours-row" data-day="6"><span class="d">Sabato</span><span class="h">07:00 – 01:00</span></div>
-            <div class="hours-row" data-day="0"><span class="d">Domenica</span><span class="h">07:00 – 00:00</span></div>
+        <div class="review-cards">
+          <article class="review-card reveal">
+            <div class="stars" role="img" aria-label="5 stelle su 5">★★★★★</div>
+            <blockquote><p>“Personale cordiale e disponibile. Cornetti e panini al mattino, birra o Aperol la sera.”</p></blockquote>
+            <div class="who">Recensione Google</div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="stars" role="img" aria-label="5 stelle su 5">★★★★★</div>
+            <blockquote><p>“Caffè buono ed economico. Due cappuccini e due pasticcini a 8 euro: buon rapporto qualità-prezzo.”</p></blockquote>
+            <div class="who">Laura B. · Google</div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="stars" role="img" aria-label="4 stelle su 5">★★★★☆</div>
+            <blockquote><p>“Buona scelta per l'arrosto italiano, caffè e cornetti. Muffin freschi.”</p></blockquote>
+            <div class="who">Giuseppe T. · Google</div>
+          </article>
+        </div>
+
+        <div class="reviews-cta reveal">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Tarantino+Coffee+%26+Drinks+Circonvallazione+Gianicolense+62+Roma" target="_blank" rel="noopener" class="btn btn-ghost">Leggi tutte le recensioni su Google</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contatti">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Contatti</span>
+          <h2>Orari e <em>posizione</em></h2>
+          <p>Circonvallazione Gianicolense 62, 00152 Roma.</p>
+        </div>
+
+        <div class="contact-split">
+          <div class="contact-left reveal-l">
+            <span class="status neutral" data-status aria-live="polite"><span class="dot"></span> <span data-status-text>Aperto tutti i giorni dalle 07:00</span></span>
+            <ul class="contact-info">
+              <li>
+                <div class="lbl">Indirizzo</div>
+                <div class="val"><address>Circonvallazione Gianicolense, 62 — 00152 Roma RM</address></div>
+              </li>
+              <li>
+                <div class="lbl">Telefono</div>
+                <div class="val"><a href="tel:+39065816692">+39 06 581 6692</a></div>
+              </li>
+              <li>
+                <div class="lbl">Servizi</div>
+                <div class="val">Pagamenti con carta · Spazi esterni · Asporto · Accessibile</div>
+              </li>
+            </ul>
+            <div class="tags">
+              <span>Caffè</span><span>Cornetti</span><span>Panini</span>
+              <span>Aperitivo</span><span>Cocktail</span><span>Drink</span>
+            </div>
+            <div class="contact-actions">
+              <a href="tel:+39065816692" class="btn btn-fill">Chiama ora</a>
+              <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Circonvallazione+Gianicolense+62+00152+Roma" target="_blank" rel="noopener" class="btn btn-ghost">Indicazioni stradali</a>
+            </div>
           </div>
-          <div class="map-frame">
-            <iframe src="https://www.google.com/maps?q=Circonvallazione%20Gianicolense%2062%2C%2000152%20Roma&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Mappa Tarantino Coffee &amp; Drinks"></iframe>
+
+          <div class="contact-right reveal-r">
+            <div class="hours-box">
+              <h3>Orari settimanali</h3>
+              <dl>
+                <div class="hours-row" data-day="1"><dt class="d">Lunedì</dt><dd class="h">07:00 – 00:00</dd></div>
+                <div class="hours-row" data-day="2"><dt class="d">Martedì</dt><dd class="h">07:00 – 00:00</dd></div>
+                <div class="hours-row" data-day="3"><dt class="d">Mercoledì</dt><dd class="h">07:00 – 00:00</dd></div>
+                <div class="hours-row" data-day="4"><dt class="d">Giovedì</dt><dd class="h">07:00 – 01:00</dd></div>
+                <div class="hours-row" data-day="5"><dt class="d">Venerdì</dt><dd class="h">07:00 – 01:00</dd></div>
+                <div class="hours-row" data-day="6"><dt class="d">Sabato</dt><dd class="h">07:00 – 01:00</dd></div>
+                <div class="hours-row" data-day="0"><dt class="d">Domenica</dt><dd class="h">07:00 – 00:00</dd></div>
+              </dl>
+            </div>
+            <div class="map-frame" id="mapFrame">
+              <div class="map-consent">
+                <span class="map-pin" aria-hidden="true"></span>
+                <p class="map-title">Circonvallazione Gianicolense 62</p>
+                <p class="map-text">La mappa è fornita da Google Maps. Caricandola, Google potrebbe impostare cookie sul tuo dispositivo.</p>
+                <div class="map-actions">
+                  <button type="button" class="btn btn-fill" id="loadMap">Mostra la mappa</button>
+                  <a href="https://www.google.com/maps/search/?api=1&amp;query=Circonvallazione+Gianicolense+62+Roma" target="_blank" rel="noopener" class="btn btn-ghost">Apri su Maps</a>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer>
     <div class="wrap">
       <div class="foot-top">
         <div class="foot-brand">
           <div class="brand">Tarantino <em>Coffee &amp; Drinks</em></div>
-          <p>Circonvallazione Gianicolense 62, 00152 Roma.</p>
+          <p>Bar, caffetteria e cocktail in Circonvallazione Gianicolense 62, 00152 Roma. Aperto tutti i giorni dalle 07:00.</p>
         </div>
         <div class="foot-col">
-          <h5>Navigazione</h5>
+          <h2>Navigazione</h2>
           <ul>
             <li><a href="#storia">Il locale</a></li>
             <li><a href="#menu">Menu</a></li>
@@ -289,23 +367,27 @@
           </ul>
         </div>
         <div class="foot-col">
-          <h5>Recapiti</h5>
+          <h2>Recapiti</h2>
           <ul>
             <li><a href="tel:+39065816692">+39 06 581 6692</a></li>
-            <li><a href="https://www.google.com/maps/search/?api=1&query=Circonvallazione+Gianicolense+62+Roma" target="_blank" rel="noopener">Circonvallazione Gianicolense 62</a></li>
-            <li><a href="#contatti">Aperto tutti i giorni dalle 07:00</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Circonvallazione+Gianicolense+62+Roma" target="_blank" rel="noopener">Circonvallazione Gianicolense 62</a></li>
+            <li><a href="#contatti">Lun–Mer e Dom 07:00–00:00</a></li>
+            <li><a href="#contatti">Gio–Sab 07:00–01:00</a></li>
           </ul>
         </div>
       </div>
       <div class="foot-bottom">
-        <span>© <span id="year"></span> Tarantino Coffee &amp; Drinks — Caffè e aperitivi</span>
-        <span>P.IVA da inserire</span>
+        <span>© <span id="year">2026</span> Tarantino Coffee &amp; Drinks — Caffè e Drink.</span>
+        <!-- Inserire qui la Partita IVA del locale, es. <span>P.IVA 00000000000</span> -->
       </div>
     </div>
   </footer>
 
-  <a href="tel:+39065816692" class="float-cta" id="floatCta">06 581 6692</a>
+  <div class="float-cta" id="floatCta">
+    <a href="tel:+39065816692" class="fc-call">Chiama <span class="fc-num">06 581 6692</span></a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Circonvallazione+Gianicolense+62+00152+Roma" target="_blank" rel="noopener" class="fc-dir">Indicazioni</a>
+  </div>
 
-  <script src="script.js"></script>
+  <script src="/script.js" defer></script>
 </body>
 </html>
